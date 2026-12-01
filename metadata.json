@@ -1,0 +1,6 @@
+{
+  "name": "Eurodepositi Rental Car - Noleggio Auto Lecce",
+  "description": "Noleggio auto facile e veloce a Lecce e nel Salento. Breve e lungo termine, consegna a domicilio o in stazione su richiesta con Mirko.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
